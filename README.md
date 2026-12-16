@@ -2,17 +2,17 @@
 
 [Engine](https://github.com/kyronaextra/sovereign-nexus) · [Project website](https://janax402.onrender.com/) · [Telegram bot](https://t.me/JANAX402_bot)
 
-A lightweight Telegram interface for JANA, the intent-compilation tier of Sovereign Nexus.
+A lightweight Telegram interface for JANA, the intent-compilation tier of my polyglot system.
 
 A compact interface for inspecting state and forwarding requests to the bot. It does not hold signing authority or independently verify or settle payments.
 
 ## Architecture
 
-This repository has no backend, no API, and no keys. The page makes no network calls (`connect-src 'none'` in its Content-Security-Policy).
+This repository has no PUBLIC backend, no API, and no keys. reach out to me for the integrations yourself. The page makes no network calls (`connect-src 'none'` in its Content-Security-Policy).
 
 - Open it from the JANA Telegram bot (the **Open JANA** button, or `/app`). The bot puts a short-lived, read-only snapshot in the URL fragment (`#d=...`), which is never sent to GitHub Pages.
 - Forms go back to the bot through `Telegram.WebApp.sendData`. This page cannot send or move funds; a send still needs a Confirm button in the chat.
-- Testnet only (Arbitrum Sepolia, the x402JANA test token). Settlement is controlled by the bot, not this page.
+- Testnet only (Arbitrum Sepolia, the x402JANA test token). Settlement is controlled by the bot, not this page. using it for test purposes atm. 
 
 ## Interface boundary
 
